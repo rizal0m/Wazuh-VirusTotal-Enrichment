@@ -1,0 +1,15 @@
+{
+  "rule": {
+    "id": 5715,
+    "description": "Suspicious connection attempt detected"
+  },
+  "agent": {
+    "id": "001",
+    "name": "windows-host"
+  },
+  "data": {
+    "srcip": "45.155.205.121",
+    "url": "http://malicious-example.com/download.exe",
+    "hash": "44d88612fea8a8f36de82e1278abb02f"
+  }
+}
